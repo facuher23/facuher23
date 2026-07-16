@@ -2,27 +2,37 @@
 
 Computer Science student from Mendoza, Argentina.
 
-## Interests
+I enjoy building embedded systems, robotics projects and learning how computers work from hardware to software.
 
-- Embedded Systems
-- Robotics
+## 🔧 Technologies
+
 - C++
+- Python
 - ESP32
-- Algorithms
-- Physics
+- Arduino
+- PlatformIO
+- Git
 
-## Current project
+## 🚀 Current Project
 
-🏎 Competition Line Follower Robot
+Competition Line Follower Robot
 
-ESP32-S3
-PlatformIO
-Pololu QTR
-PD Control
+- ESP32-S3
+- PD Control
+- Pololu QTR-8RC
+- DRV8833
 
-## Learning
+## 📚 Currently Learning
 
 - Processor Architecture
 - Operating Systems
 - Computer Networks
 - Modern C++
+
+## 📫 Links
+
+🌐 Portfolio
+
+💼 LinkedIn
+
+📂 GitHub Projects
