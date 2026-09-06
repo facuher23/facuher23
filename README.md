@@ -31,7 +31,7 @@ Competition Line Follower Robot
 
 ## 📫 Links
 
-🌐 My CV: https://facuher23.github.io/Mi-Pagina-Web/
+🌐 My CV: https://facuher23.github.io/Mi-CV
 
 💼 LinkedIn: www.linkedin.com/in/facundoher
 
