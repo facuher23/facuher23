@@ -49,7 +49,7 @@ I build things that move, sense and (sometimes) work on the first try. I like un
 
 ## Links
 
-- 🌐 [Portfolio / CV](https://facuher23.github.io/Mi-CV)
+- 🌐 [Portfolio / CV](https://facuher23.github.io/mi-cv)
 - 💼 [LinkedIn](https://www.linkedin.com/in/facundoher)
 - 📂 [All repositories](https://github.com/facuher23?tab=repositories)
 
