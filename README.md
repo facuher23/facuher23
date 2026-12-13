@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Facundo 👋</h1>
 
 <p align="center">
-  Student from Mendoza, Argentina 🇦🇷 · Embedded systems, robotics and physics<br>
+  Student from Mendoza, Argentina 🇦🇷 · Robotics, embedded systems and physics<br>
   Heading to <b>Mechatronics Engineering @ UNCuyo</b>
 </p>
 
@@ -11,21 +11,22 @@
 
 I build things that move, sense and (sometimes) work on the first try. I like understanding systems from the hardware up: microcontrollers, control, mechanics, and the physics behind them (relativity, quantum mechanics, time).
 
-- 🤖 Member of **Kairos**, an FTC robotics team
-- 💻 Competed in **OIA** (Argentine Informatics Olympiad), National round 2026
-- 🏎️ Built a competition line follower for Copa Robótica 2026
-- 🎓 Plan: Mechatronics Engineering at UNCuyo, then maybe Instituto Balseiro
+## Highlights
+
+- 🏆 **Copa Robótica 2026**: provincial champion of Mendoza, then the national final in Neuquén (25th of 48). Two honorable mentions: best photo and best teamwork.
+- 💻 **OIA 2026** (Argentine Informatics Olympiad): called to the National round, Level 2, competitive programming in C++.
+- 🤖 **FTC team Kairos #34144**: robot design and programming, currently working on a turret shooter.
+- 🏎️ Building line-follower robots since 2022.
 
 ## Projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| **TARS Line Follower** | Competition line-following robot with PD control | ESP32-S3, Pololu QTR-8RC, DRV8833, C++ / PlatformIO |
-| **Jarvis** *(in progress)* | Smart room assistant: voice, sensors and home automation | ESP32, Python |
-| **FTC Robot (Kairos)** | Mechanical and software work on the team robot; currently modeling the shooter in CAD | Onshape, Java/Android |
-| **Invitation website** | Small personal web project | HTML / CSS / JS |
-
-> Repos are being cleaned up and documented. Pinned ones are the most up to date.
+| [**pata-negra-esp32**](https://github.com/facuher23/pata-negra-esp32) | Line-follower robot firmware: PD control, auto sensor calibration, 31.25 kHz PWM, live PD tuning from a web page | ESP32-S3, C++, PlatformIO, 5× TCRT5000, TB6612FNG |
+| [**kairos**](https://github.com/facuher23/kairos) | Website of my FTC team: roster, robot, gallery, sponsors, outreach | HTML, CSS, JS |
+| [**mi-cv**](https://github.com/facuher23/mi-cv) | Personal CV / portfolio site | HTML, CSS |
+| **Jarvis** *(in progress)* | Offline smart-room assistant: claps now, wake-word voice control next. ESP-NOW nodes for lights, fan and IR devices | ESP32-C3 / S3, C++, ESP-NOW, ESP-SR |
+| **FTC turret shooter** *(in progress)* | Rotating turret with a 3:1 gear sector, servo-aimed, motor-driven wheel | Onshape, 3D printing, Java |
 
 ## Tech
 
@@ -34,22 +35,22 @@ I build things that move, sense and (sometimes) work on the first try. I like un
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
 ![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat&logo=platformio&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Onshape](https://img.shields.io/badge/Onshape-1E1E1E?style=flat)
 
-**Also:** PD control · CAD (Onshape) · PCB/wiring basics · competitive programming
+**Also:** PD control · CAD (Onshape) · 3D printing · electronics prototyping · competitive programming
 
 ## Currently learning
 
-- Control theory and sensor fusion
+- Mechanical design in Onshape
 - Modern C++ and Rust
+- Control theory
 - Computer architecture and operating systems
-- English (B1 certified, aiming higher)
 
 ## Links
 
-- 🌐 [Portfolio / CV](https://facuher23.github.io/mi-cv)
+- 🌐 [Portfolio / CV](https://facuher23.github.io/Mi-CV)
 - 💼 [LinkedIn](https://www.linkedin.com/in/facundoher)
 - 📂 [All repositories](https://github.com/facuher23?tab=repositories)
 
